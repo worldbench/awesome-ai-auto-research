@@ -1193,6 +1193,7 @@ Nine AI-generated posters -- six portrait and three landscape -- produced from t
 | [Awesome-Auto-Research-Tools](https://github.com/handsome-rich/Awesome-Auto-Research-Tools) | [![GitHub](https://img.shields.io/github/stars/handsome-rich/Awesome-Auto-Research-Tools)](https://github.com/handsome-rich/Awesome-Auto-Research-Tools) | Automated research tools catalog |
 | [awesome-autoresearch](https://github.com/alvinunreal/awesome-autoresearch) | [![GitHub](https://img.shields.io/github/stars/alvinunreal/awesome-autoresearch)](https://github.com/alvinunreal/awesome-autoresearch) | Autonomous improvement loops and research agents |
 | [awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) | [![GitHub](https://img.shields.io/github/stars/Leey21/awesome-ai-research-writing)](https://github.com/Leey21/awesome-ai-research-writing) | Prompt templates and agent skills for AI-assisted writing |
+| [ai-science-tracker](https://github.com/marcello-pichini/ai-science-tracker) | [![GitHub](https://img.shields.io/github/stars/marcello-pichini/ai-science-tracker)](https://github.com/marcello-pichini/ai-science-tracker) | Open catalog of AI-enabled scientific discoveries with source links and evidence levels; read-only MCP server and JSON API |
 
 
 ### Idea Generation
