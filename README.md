@@ -1217,6 +1217,7 @@ Nine AI-generated posters -- six portrait and three landscape -- produced from t
 | [AutoSurvey](https://github.com/AutoSurveys/AutoSurvey) | [![GitHub](https://img.shields.io/github/stars/AutoSurveys/AutoSurvey)](https://github.com/AutoSurveys/AutoSurvey) | Automated comprehensive literature surveys |
 | [storm](https://github.com/stanford-oval/storm) | [![GitHub](https://img.shields.io/github/stars/stanford-oval/storm)](https://github.com/stanford-oval/storm) | Wikipedia-style article generation (STORM) |
 | [lune-mcp-server](https://github.com/RetrogradeLabs/lune-mcp-server) | [![GitHub](https://img.shields.io/github/stars/RetrogradeLabs/lune-mcp-server)](https://github.com/RetrogradeLabs/lune-mcp-server) | MCP client for the hosted Lune Research corpus: paper search, citation traversal, evidence extraction, quote-backed claim verification (API key required) |
+| [crossref-doi-scholarly-metadata-mcp](https://github.com/theluckystrike/crossref-doi-scholarly-metadata-mcp) | [![GitHub](https://img.shields.io/github/stars/theluckystrike/crossref-doi-scholarly-metadata-mcp)](https://github.com/theluckystrike/crossref-doi-scholarly-metadata-mcp) | MCP server for Crossref DOI resolution, scholarly work search, journal metadata, and research funder lookups |
 
 
 ### Coding & Experiments
