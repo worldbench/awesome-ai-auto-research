@@ -181,6 +181,7 @@ Nine AI-generated posters -- six portrait and three landscape -- produced from t
 | [![01](https://worldbench.github.io/assets/auto-research/posters/Gemini-Pro.png)](https://worldbench.github.io/awesome-ai-auto-research#exhibition) | [![02](https://worldbench.github.io/assets/auto-research/posters/Qwen-Image-2.0.png)](https://worldbench.github.io/awesome-ai-auto-research#exhibition) | [![03](https://worldbench.github.io/assets/auto-research/posters/Claude-Opus4.7.jpg)](https://worldbench.github.io/awesome-ai-auto-research#exhibition) |
 | **01 Gemini Pro** | **02 Qwen-Image-2.0** | **03 Claude Opus 4.7** |
 | [![04](https://worldbench.github.io/assets/auto-research/posters/SenseNova-U1-8B-MoT.png)](https://worldbench.github.io/awesome-ai-auto-research#exhibition) | [![05](https://worldbench.github.io/assets/auto-research/posters/GPT-5.5.png)](https://worldbench.github.io/awesome-ai-auto-research#exhibition) | [![06](https://worldbench.github.io/assets/auto-research/posters/Seedream-4.0.png)](https://worldbench.github.io/awesome-ai-auto-research#exhibition) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 | **04 SenseNova-U1** | **05 GPT-5.5** | **06 Seedream 4.0** |
 
 **Landscape Format**
