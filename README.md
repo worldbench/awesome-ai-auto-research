@@ -1233,6 +1233,7 @@ Nine AI-generated posters -- six portrait and three landscape -- produced from t
 | [SWE-bench](https://github.com/princeton-nlp/SWE-bench) | [![GitHub](https://img.shields.io/github/stars/princeton-nlp/SWE-bench)](https://github.com/princeton-nlp/SWE-bench) | Real-world GitHub issue resolution benchmark |
 | [Thoth](https://github.com/SeeleAI/Thoth) | [![GitHub](https://img.shields.io/github/stars/SeeleAI/Thoth)](https://github.com/SeeleAI/Thoth) | Dashboard-first Claude Code and Codex runtime for durable autoresearch runs, work-item locks, ledgers, and reviewable verdicts |
 | [TheoremOS](https://github.com/HuggingMath/theorem-os) | [![GitHub](https://img.shields.io/github/stars/HuggingMath/theorem-os)](https://github.com/HuggingMath/theorem-os) | Lean 4 workbench and Linux CLI for coordinating proof tasks, replaying candidate attempts, and verifying the original formal goals |
+| [AION](https://github.com/ztxtech/aion) | [![GitHub](https://img.shields.io/github/stars/ztxtech/aion)](https://github.com/ztxtech/aion) | Time-series research harness for agent-led forecasting experiments, with evidence checks, experiment memory, and independent review |
 
 
 ### Peer Review
