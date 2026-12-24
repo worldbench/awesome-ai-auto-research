@@ -1100,6 +1100,8 @@ Nine AI-generated posters -- six portrait and three landscape -- produced from t
 | `ScienceIDE` | [![arXiv](https://img.shields.io/badge/arXiv-2609.19134-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2609.19134)<br>ScienceIDE: Turning World's Scientific Codebase into Agent Learnable Environments | arXiv '26 | - | [![GitHub](https://img.shields.io/github/stars/aitofound/ScienceIDE)](https://github.com/aitofound/ScienceIDE) |
 | `RIDAR` | [![arXiv](https://img.shields.io/badge/arXiv-2610.31372-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2610.31372)<br>RIDAR: Safeguarding Research Integrity in Autonomous Research Agents via Automated Detection and Runtime Intervention | arXiv '26 | [Dataset](https://huggingface.co/datasets/THU-KEG/RIDAR) | [![GitHub](https://img.shields.io/github/stars/THU-KEG/RIDAR)](https://github.com/THU-KEG/RIDAR) |
 | `POSEIDON` | [![arXiv](https://img.shields.io/badge/arXiv-2610.32448-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2610.32448)<br>POSEIDON: Scaling Training Environments for Scientific Agents from Code Repositories | arXiv '26 | - | - |
+| `RSI-Master` | [![arXiv](https://img.shields.io/badge/arXiv-2609.35561-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2609.35561)<br>RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement | arXiv '26 | - | - |
+| `Dr. Bench` | [![arXiv](https://img.shields.io/badge/arXiv-2510.02190-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2510.02190)<br>Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports | arXiv '25 | - | - |
 ||
 
 
