@@ -1243,6 +1243,7 @@ Nine AI-generated posters -- six portrait and three landscape -- produced from t
 | [paper-reviewer](https://github.com/deep-diver/paper-reviewer) | [![GitHub](https://img.shields.io/github/stars/deep-diver/paper-reviewer)](https://github.com/deep-diver/paper-reviewer) | arXiv paper reviews + blog posts |
 | [ai-peer-review](https://github.com/poldrack/ai-peer-review) | [![GitHub](https://img.shields.io/github/stars/poldrack/ai-peer-review)](https://github.com/poldrack/ai-peer-review) | Multi-LLM reviews + meta-review synthesis |
 | [openreviewer](https://github.com/maxidl/openreviewer) | [![GitHub](https://img.shields.io/github/stars/maxidl/openreviewer)](https://github.com/maxidl/openreviewer) | Llama-8B fine-tuned on 79K expert reviews |
+| [the-eye-citation-verifier-space](https://github.com/lewis-hue/the-eye-citation-verifier-space) | [![GitHub](https://img.shields.io/github/stars/lewis-hue/the-eye-citation-verifier-space)](https://github.com/lewis-hue/the-eye-citation-verifier-space) | Gradio Hugging Face Space for live peer-review DOI verification and retraction checks against Crossref and OpenAlex with zero API keys |
 
 <div align="center">
 
