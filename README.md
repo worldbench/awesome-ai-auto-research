@@ -1243,6 +1243,7 @@ Nine AI-generated posters -- six portrait and three landscape -- produced from t
 | [paper-reviewer](https://github.com/deep-diver/paper-reviewer) | [![GitHub](https://img.shields.io/github/stars/deep-diver/paper-reviewer)](https://github.com/deep-diver/paper-reviewer) | arXiv paper reviews + blog posts |
 | [ai-peer-review](https://github.com/poldrack/ai-peer-review) | [![GitHub](https://img.shields.io/github/stars/poldrack/ai-peer-review)](https://github.com/poldrack/ai-peer-review) | Multi-LLM reviews + meta-review synthesis |
 | [openreviewer](https://github.com/maxidl/openreviewer) | [![GitHub](https://img.shields.io/github/stars/maxidl/openreviewer)](https://github.com/maxidl/openreviewer) | Llama-8B fine-tuned on 79K expert reviews |
+| [research-partner-agent](https://github.com/mhngu23/research-partner-agent) | [![GitHub](https://img.shields.io/github/stars/mhngu23/research-partner-agent)](https://github.com/mhngu23/research-partner-agent) | Self-hosted Discord and Slack bot that reviews a group member's own paper draft, looks up each cited reference in Crossref, DataCite, OpenAlex and arXiv, and re-reviews a new version against its earlier review |
 
 <div align="center">
 
