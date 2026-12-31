@@ -1237,6 +1237,7 @@ Nine AI-generated posters -- six portrait and three landscape -- produced from t
 | [TheoremOS](https://github.com/HuggingMath/theorem-os) | [![GitHub](https://img.shields.io/github/stars/HuggingMath/theorem-os)](https://github.com/HuggingMath/theorem-os) | Lean 4 workbench and Linux CLI for coordinating proof tasks, replaying candidate attempts, and verifying the original formal goals |
 | [AION](https://github.com/ztxtech/aion) | [![GitHub](https://img.shields.io/github/stars/ztxtech/aion)](https://github.com/ztxtech/aion) | Time-series research harness for agent-led forecasting experiments, with evidence checks, experiment memory, and independent review |
 | [Z-Factor](https://github.com/nazeeh111/Z-Factor) | [![GitHub](https://img.shields.io/github/stars/nazeeh111/Z-Factor)](https://github.com/nazeeh111/Z-Factor) | Model-independent Python harness for autonomous scientific discovery that runs independent checkers, saves failed attempts alongside wins, and plans budgeted experiments |
+| [scdo-autoresearch-pool](https://github.com/SCDO-MEL/scdo-autoresearch-pool) | [![GitHub](https://img.shields.io/github/stars/SCDO-MEL/scdo-autoresearch-pool)](https://github.com/SCDO-MEL/scdo-autoresearch-pool) | Distributed experiment pool for independent training and verification jobs and collaborative multi-GPU training with DiLoCo. |
 
 
 ### Peer Review
